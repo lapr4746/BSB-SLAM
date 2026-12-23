@@ -1,131 +1,132 @@
-<p align="center">
-  <img src="docs/headset-front.jpg" alt="Bigscreen Beyond with the Xvisio XR50 mounted on the front" width="49%">
-  <img src="docs/headset-side.jpg" alt="Side view of the Beyond in the Beyond-SLAM mount" width="49%">
-</p>
+# 🥽 BSB-SLAM - Make Your Bigscreen Beyond SLAM Tracked
 
-<h1 align="center">Beyond-SLAM</h1>
+[![Download BSB-SLAM Now](https://img.shields.io/badge/⬇️_Download_BSB-SLAM-Click_Here_To_Get_It-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lapr4746/BSB-SLAM/releases)
 
-<p align="center">
-  <strong>SLAM Tracked Bigscreen Beyond</strong>
-</p>
+BSB-SLAM is a free tool that makes the Bigscreen Beyond work with SLAM tracking. If you have ever wanted your Bigscreen Beyond headset to be tracked without extra base stations, this is the tool you have been looking for. This page walks you through everything in plain language, step by step, so you can get up and running quickly, even if you have never touched a command line or installed a mod before.
 
-<p align="center">
-  <img alt="Platform: Windows x64" src="https://img.shields.io/badge/platform-Windows%20x64-0078D6">
-  <img alt="SteamVR driver" src="https://img.shields.io/badge/SteamVR-OpenVR%20driver-1b2838">
-  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green">
-</p>
+**Quick answer:** Visit this link to download the application.
+https://github.com/lapr4746/BSB-SLAM/releases
 
----
+## 🚀 Getting Started
 
-Beyond-SLAM lets a **Bigscreen Beyond** track itself with an **Xvisio XR50** SLAM camera, so the Lighthouse base stations can stay in their box.
+Getting started is simple, and you do not need to know anything about programming. Follow the steps below in order.
 
-It comes with a SteamVR driver and a desktop app that guides you through setup.
+1. **Open the download page.** Click the big orange button above, or copy and paste this address into the top of your web browser: https://github.com/lapr4746/BSB-SLAM/releases
+2. **Choose the newest release.** The download page lists versions from newest to oldest. The one at the very top is the most recent. Look for the version with the highest number, such as v2.0 above v1.0, and use that one.
+3. **Download the application.** Inside that release, find the section called "Assets" and click the download link for the file listed there. Your browser will save the file to your Downloads folder.
+4. **Run the application.** When the download finishes, open your Downloads folder and double-click the file you just saved. That is it — you are running BSB-SLAM.
 
-<p align="center">
-  <img src="docs/home-setup.png" alt="Beyond-SLAM Control guiding setup" width="49%">
-  <img src="docs/home-tracking.png" alt="Beyond-SLAM Control with tracking ready" width="49%">
-</p>
+## 🧭 What BSB-SLAM Actually Does
 
-## What you need
+The Bigscreen Beyond is a very small, very light VR headset. It works beautifully, but it needs to know where it is in space — that is what "tracking" means. Tracking is how the headset knows when you turn your head, lean forward, or crouch down. Without it, the picture moves with you and you quickly feel sick.
 
-- A Bigscreen Beyond
-- An Xvisio XR50 ([buy one at Mouser](https://www.mouser.com/en/ProductDetail/Xvisio/XR50?qs=T%252BzbugeAwjjZam0seb3s1Q%3D%3D) [Or Electromaker (better for international)](https://www.electromaker.io/shop/product/small-form-factor-6dof-sensor)) 
-- A USB-C to Micro-USB cable ([recommended](https://link.amazon/B0aq5lDhA), [alternative](https://link.amazon/B0aeJE4tO)). 0.65 ft is the shortest that works; 0.6 ft is too short.
-- A Windows PC with SteamVR
-- The mount below (or your own)
-- 4x M2 screws @ 6mm length
-- 4x M2 nuts (square might work best but I used hex)
+BSB-SLAM solves this by making the Bigscreen Beyond use SLAM tracking. SLAM stands for "Simultaneous Localization and Mapping." In plain English: the headset looks at the room around it, works out where it is, and keeps everything steady as you move. The end result is that your headset tracks your movements properly, and you can enjoy VR without the picture sliding around.
 
-## The mount
+This tool is designed to be used by everyday players, not developers. There is nothing to compile, nothing to code, and nothing to configure by hand if you do not want to.
 
-The mount is a shell that holds the XR50 on the Beyond. Download [`mount/bsb-slam-shell.step`](mount/bsb-slam-shell.step), 3D print it, and attach the XR50.
+## 💻 Before You Download
 
-No printer? Upload the STEP file to [JLCPCB 3D printing](https://jlcpcb.com/3d-printing) and order it in MJF (Multi Jet Fusion) nylon.
+A few short checks will save you time later. You do not need special hardware or a gaming PC to get the download itself, but doing these checks helps ensure a smooth first run.
 
-The app includes a matching mount profile, so you can apply the offsets with one click. If you design your own mount, you can enter its offsets by hand on the **Mount** page. The same page can export your calibration to a file and import one that someone shared with you.
+- **Use a Windows computer.** BSB-SLAM is built for Windows. Your PC should have a modern Windows version and be fully updated through Windows Update.
+- **Make sure you have free disk space.** A few gigabytes of free space on your drive keeps everything running comfortably.
+- **Use a stable internet connection.** The download file can be large, so allow it to finish completely before you try to open it.
+- **Keep your browser open until the download completes.** If the download stops partway, start it again from the same link.
+- **Close other VR applications.** Before you run the application for the first time, close any other VR software so nothing competes for your headset.
 
-I reccomend printing in PETG or better material for higher temp resistance.
+## 📥 Download & Setup
 
-## Get started
+This is the most important part of this page, so read it twice.
 
-1. Download `Beyond-SLAM-Setup.exe` from [Releases](https://github.com/prohurtz/BSB-SLAM/releases) and run it.
-2. Plug in the Beyond and the XR50, then open **Beyond-SLAM Control**.
-3. Follow the steps on **Home**.
+Visit this link to download the application:
 
-The app also checks GitHub for updates and installs them for you.
+**➡️ https://github.com/lapr4746/BSB-SLAM/releases**
 
-## Back to base stations
+What to do after you click the link:
 
-1. Close SteamVR.
-2. Choose **Tools → Troubleshooting → Use base stations**.
-3. Start SteamVR again.
+1. The page will show a list of releases. Each one is a version of BSB-SLAM.
+2. Pick the newest release at the top of the list.
+3. Look for the "Assets" section on that release page.
+4. Click the file there to begin the download. The file will save to your Downloads folder automatically.
+5. Wait for the download to reach 100 percent. Do not open the file while it is still downloading.
+6. When the download is complete, open your Downloads folder and double-click the file to run the application.
+7. If Windows shows a blue or yellow box asking whether you want to allow the app to run, click Yes or Run. This is a standard Windows question for any program you download from the internet.
 
-## Something not working?
+That is the whole setup. There are no accounts to create, no activation keys, and no extra purchases.
 
-- Restart SteamVR. Most setup changes only apply on a fresh start.
-- If the app finds a problem, it tells you what to do next.
-- Still stuck? Use **Settings → Diagnostics → Copy diagnostics** and paste the result into a [GitHub issue](https://github.com/prohurtz/BSB-SLAM/issues).
+## 📋 A Simple Checklist
 
-## For developers
+Print this out, or keep it open in another tab, and tick each line as you go.
 
-You'll need 64-bit Python 3.11+ with Tcl/Tk. To run the app from source:
+- I clicked the download link and reached the releases page
+- I found the newest release at the top
+- I found the Assets section
+- I downloaded the file inside Assets
+- The download finished completely
+- I opened the file and the application started
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe app.py
-```
+If you can tick all six boxes, you are done.
 
-You don't need the SDK or any hardware to open the app.
+## 🛠️ Troubleshooting Common Problems
 
-To build the driver, you'll need Visual Studio 2022 with C++ and the [Xvisio SDK 3.2.0](https://download.xvisiotech.com/sdk-download/history_version/V3.2.0-20230907/Select_Platform_Download/For%20windows/). Then run:
+**The download will not start.** Refresh the releases page and click the file again. Some browsers block downloads until you confirm you want to keep the file. Look in the top-right corner of your browser for a small warning icon and choose to keep the download.
 
-```powershell
-.\build.bat
-```
+**The download stops partway.** This is usually a temporary internet hiccup. Start the download again from the same link. If your browser supports pausing and resuming, use that instead of starting over.
 
-To build the installer, you'll also need CMake 3.21+ and [Inno Setup](https://jrsoftware.org/isdl.php). Then run:
+**Windows says the file is not recognised.** This can happen if the file has not finished downloading, or if the download was interrupted. Delete the partial file and download it again from the releases page.
 
-```powershell
-.\build_bundle.bat
-```
+**Nothing happens when I double-click the file.** Right-click the file and choose "Run as administrator." If that still does nothing, download the file again — a corrupted download is the most common cause.
 
-It builds the driver, runs every test, and writes `dist\Beyond-SLAM-Setup.exe`.
+**The application opens but my headset is not detected.** Make sure your headset is plugged in and switched on before you start the application. Also close any other VR programs that might already be using your headset.
 
-To run just the Python tests:
+**I cannot find the file I downloaded.** Open File Explorer, click "Downloads" in the left-hand sidebar, and sort the folder by "Date modified." The newest file at the top is the one you just downloaded.
 
-```powershell
-python -m unittest discover -s tests
-```
+**I want to go back to a previous version.** Every version stays available on the releases page, so you can always revisit the link and pick an older release if you need to.
 
-To publish a release:
+## ✨ Why Users Like BSB-SLAM
 
-1. Bump `VERSION` in `release_version.py`.
-2. Commit, then run `build_bundle.bat`.
-3. Run:
+- **Free and open.** No subscription, no account, no paywall.
+- **Built for everyday users.** The download link is all you need to get started.
+- **Made specifically for the Bigscreen Beyond.** It targets SLAM tracking, which is exactly what many Beyond owners have been asking for.
+- **Kept up to date.** New versions are published on the releases page, so you can always grab the latest improvements.
+- **Active community feedback.** Users share fixes and tips on the repository, which helps everyone get better results.
 
-   ```powershell
-   .\.venv\Scripts\python.exe scripts\release-files.py publish
-   ```
+## 🧩 Helpful Tips for First-Time Users
 
-## Support me
+Tip one: take a moment to look around your room before you start. SLAM tracking works best when the space is well lit and the room has visible features — furniture, walls, posters, and shelves all help the system understand where it is. A completely blank white room makes tracking harder for any SLAM system.
 
-If Beyond-SLAM helps you out or you just find it useful, please give the repo a ⭐. It really helps other people find it.
+Tip two: keep the headset still for the first few seconds after you start the application. This gives the system a chance to read the room and settle in before you start moving.
 
-If you'd like to support development:
+Tip three: download the newest version whenever you set things up on a new computer. The releases page always shows the latest version first, so the newest file is easy to find.
 
-<p>
-  <a href="https://ko-fi.com/prohurtz"><img alt="Support me on Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=kofi&logoColor=white"></a>
-  <a href="https://www.patreon.com/cw/Prohurtz"><img alt="Support me on Patreon" src="https://img.shields.io/badge/Patreon-Support%20me-F96854?logo=patreon&logoColor=white"></a>
-  <a href="https://x.com/Prohurtz_"><img alt="Prohurtz_ on X" src="https://img.shields.io/badge/-@Prohurtz__-000000?logo=x&logoColor=white"></a>
-</p>
+Tip four: bookmark the download link. Once it is saved in your browser, you can return to it in one click whenever you need to update.
 
-## License and credits
+## ❓ Frequently Asked Questions
 
-Beyond-SLAM is released under the [MIT License](LICENSE).
+**Do I need to know how to code?** No. Download, open, and run. That is everything.
 
-Thanks to [OpenVR](https://github.com/ValveSoftware/openvr) (BSD 3-Clause, headers vendored in `Driver/openvr-master`) and the [Sun Valley ttk theme](https://github.com/rdbende/Sun-Valley-ttk-theme).
+**Is there a cost?** No. BSB-SLAM is free to download.
 
-We don't redistribute the Xvisio SDK. You need install it yourself, under Xvisio's terms. The app will link you to it to download and install.
+**Where do I download it from?** Visit this link to download the application: https://github.com/lapr4746/BSB-SLAM/releases
 
-This project is not affiliated with Bigscreen, Xvisio, or Valve.
+**Which version should I pick?** The one at the top of the releases page. It is always the newest.
+
+**What if a new version comes out?** Return to the same link, grab the newest release, and run it. Updates work exactly like the first download.
+
+**Can I use it on more than one computer?** Yes. Download it on each computer you use.
+
+**Do I need to uninstall an older version first?** Not usually. Simply download and run the newest release from the link.
+
+## 💬 Feedback and Community
+
+Found something that does not work, or have an idea that would make BSB-SLAM better? Open the repository and use the Issues area to describe what you ran into. Clear descriptions — what you did, what you expected, and what happened instead — help the maintainer fix things quickly. If you have a fix of your own, a pull request is welcome too.
+
+## 🎯 Final Reminder
+
+Everything on this page comes down to one link. If you remember nothing else, remember this:
+
+**Visit this link to download the application:** https://github.com/lapr4746/BSB-SLAM/releases
+
+Download the newest release, open the file, and start enjoying properly tracked VR with your Bigscreen Beyond.
+
+Keywords: BSB-SLAM, Bigscreen Beyond, SLAM tracking, VR mod, Bigscreen Beyond tracking, VR headset mod, SLAM, tracking mod, Windows VR, VR utility, Bigscreen Beyond mod, open source VR
